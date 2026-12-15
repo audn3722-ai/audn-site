@@ -280,7 +280,7 @@ export const menu: { key: NavKey; path: string; children: { key: NavKey; path: s
   { key: 'students', path: 'students/', children: [
     { key: 'schedule', path: 'students/schedule/' }, { key: 'practice', path: 'students/practice/' }, { key: 'materials', path: 'students/materials/' } ] },
   { key: 'research', path: 'education/teachers/', children: [
-    { key: 'teachers', path: 'education/teachers/' }, { key: 'researchPage', path: 'education/research/' } ] },
+    { key: 'teachers', path: 'education/teachers/' } ] },  // 'Исследования и практика' (education/research/) скрыто до появления материалов
   { key: 'news', path: 'news/', children: [
     { key: 'newsAll', path: 'news/' }, { key: 'announcements', path: 'news/announcements/' } ] },
 ];
